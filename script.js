@@ -1,4 +1,4 @@
 const menu=document.querySelector('.menu-toggle');const nav=document.querySelector('#nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-const downloads={windows:"",android:"",voice:"",launcher:""};const socials={discord:"",telegram:""};
+const downloads={windows:"",android:"https://drive.google.com/file/d/1dG3lGKD4sbHD-AUyaYLDrv8zgwDDrsRq/view?usp=drivesdk",voice:"",launcher:""};const socials={discord:"",telegram:""};
 document.querySelectorAll('[data-file]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const url=downloads[a.dataset.file];if(url)location.href=url;else alert('لینک دانلود این فایل هنوز توسط مدیریت سرور ثبت نشده است.');}));
 document.querySelectorAll('[data-social]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const url=socials[a.dataset.social];if(url)window.open(url,'_blank','noopener');else alert('لینک این شبکه اجتماعی هنوز ثبت نشده است.');}));
